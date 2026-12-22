@@ -1,0 +1,42 @@
+#STRING
+b='moha'
+a="mahi"
+c='''mohana'''
+print(type(a),type(b),type(c))
+#Methods
+#1.UPPER
+m="Describing me"
+print(m.upper())
+#2.Lower
+print(m.lower())
+#capitalize
+print(m.capitalize())
+#Endswith
+print(m.endswith("ing"))
+print(m.endswith('g'))
+#Startswith
+print(m.startswith("Desc"))
+print(m.startswith('D'))
+#replace
+print(m.replace("me","yours"))
+#Index
+print(m.index("Desc"))
+#Find
+print(m.find("me"))
+#count
+print(m.count('e'))
+#prefix
+print(m.removeprefix("Describing"))
+#suffix
+print(m.removesuffix("me"))
+b="python life channel"
+print(b.split())
+c="   mahi "
+print(len(c))
+print(c.strip())
+r=c.rstrip()
+print(len(r))
+print(r)
+h=c.lstrip()
+print(len(h))
+print(h)
